@@ -7,14 +7,14 @@
 | CIF | 13049596 |
 | Brand | AXON SOFT |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.126 |
 | Website | [https://axon-soft.com](https://axon-soft.com) |
 | Careers | [https://axon-soft.com/careers/](https://axon-soft.com/careers/) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
 ## Current Job Listings (11)
 
-_Generated: 2026-12-04T14:35:32.480Z_
+_Generated: 2026-12-05T15:26:15.221Z_
 
 ### Senior Manual QA Engineer
 
