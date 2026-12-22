@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.126 |
 | Website | [https://axon-soft.com](https://axon-soft.com) |
 | Careers | [https://axon-soft.com/careers/](https://axon-soft.com/careers/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (11)
 
-_Generated: 2026-12-21T14:45:11.088Z_
+_Generated: 2026-12-22T13:46:46.075Z_
 
 ### Senior Manual QA Engineer
 
